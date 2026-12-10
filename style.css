@@ -1,0 +1,203 @@
+/* davidrehan.de · Stand 10.12.2026
+   Schriften selbst gehostet (fonts/, SIL OFL): Fraunces (Überschriften), Figtree (Text). Keine Google-Fonts-Einbindung. */
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+
+:root{
+  --petrol:#12393B; --petrol-2:#0D2C2E; --bg:#F6F4EF; --sand:#E5E1D8; --line:#E2DDD2; --grau:#5E6B6B; --weiss:#FFFFFF;
+  /* Akzent: Limette (siehe _vorlagen/Markenauftritt_David_Rehan.md) */
+  --akzent:#C8EE6A; --auf-akzent:#12393B; --akzent-hell:#C8EE6A; --akzent-flaeche:#EDF8CF; --akzent-text:#4F6B12;
+  --serif:"Fraunces","Iowan Old Style",Georgia,serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --breite:1120px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.65 var(--sans);color:var(--petrol);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--akzent-text);text-underline-offset:3px}
+.c{max-width:var(--breite);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;letter-spacing:-.005em}
+h1{font-size:clamp(34px,5.2vw,54px)}
+h2{font-size:clamp(28px,3.6vw,40px);max-width:22ch}
+h3{font-size:22px;line-height:1.3}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--akzent-text);margin-bottom:14px}
+.lead{font-size:19px;color:var(--grau);max-width:52ch}
+.grau{color:var(--grau)}
+section{padding:96px 0}
+section + section{border-top:1px solid var(--line)}
+
+/* Buttons */
+.btn{display:inline-block;background:var(--akzent);color:var(--auf-akzent);font-weight:600;font-size:16px;padding:15px 24px;border-radius:6px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--akzent-hell);outline-offset:3px}
+.link{font-weight:600;color:var(--petrol);text-decoration:underline;text-decoration-color:var(--akzent-hell);text-decoration-thickness:2px;text-underline-offset:5px}
+
+/* Kopfzeile */
+.kopf{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.94);backdrop-filter:saturate(1.2);border-bottom:1px solid var(--line)}
+.kopf .c{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.marke{font-family:var(--serif);font-size:21px;color:var(--petrol);text-decoration:none}
+.nav{display:flex;gap:26px;align-items:center;font-size:15px}
+.nav a{color:var(--petrol);text-decoration:none}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--akzent-hell)}
+.nav .btn{padding:10px 16px;font-size:15px;color:var(--auf-akzent)}
+@media(max-width:860px){.nav a:not(.btn){display:none}}
+
+/* Hero */
+.hero{padding:72px 0 88px}
+.hero .c{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:center}
+.hero h1{margin-bottom:22px;max-width:17ch}
+.hero .aktion{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:32px}
+.hero .klein{font-size:14px;color:var(--grau);margin-top:18px}
+.foto{aspect-ratio:4/5;background:var(--sand);border-radius:10px;overflow:visible;box-shadow:-16px 16px 0 var(--akzent-hell);display:grid;place-items:center;text-align:center;color:var(--grau);font-size:14px;padding:20px}
+.foto{padding:0}.foto picture{display:contents}.foto img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+
+
+/* Zahlenband */
+.zahlen{background:var(--petrol);color:var(--bg);padding:48px 0 40px}
+.zahlen .gitter{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.zahlen b{display:block;white-space:nowrap;font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,38px);color:var(--akzent-hell);line-height:1.1;margin-bottom:6px}
+.zahlen span{font-size:15px;opacity:.88}
+.zahlen .fuss{font-size:13px;opacity:.7;margin-top:28px}
+
+/* Problem */
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.anzeichen{list-style:none;border-top:1px solid var(--line)}
+.anzeichen li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:36px 1fr;gap:8px}
+.anzeichen li::before{content:counter(a,decimal-leading-zero);counter-increment:a;font-family:var(--serif);color:var(--akzent-text)}
+.anzeichen{counter-reset:a}
+.zitat{font-family:var(--serif);font-size:24px;line-height:1.35;margin-top:28px;padding-left:20px;border-left:3px solid var(--akzent)}
+
+/* Leistungen */
+.leistungen{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;margin-top:48px}
+.karte{background:var(--weiss);border:1px solid var(--line);border-radius:10px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.karte.haupt{background:var(--petrol);color:var(--bg);border-color:var(--petrol)}
+.karte.haupt .grau{color:#C9D3D1}
+.karte ul{padding-left:18px;font-size:15px}
+.karte li{margin:4px 0}
+.karte .marken{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--akzent-text)}
+.karte.haupt .marken{color:var(--akzent-hell)}
+.karte .spaeter{display:inline-block;font-size:12px;font-weight:600;background:var(--akzent-flaeche);color:var(--petrol);padding:2px 10px;border-radius:99px;align-self:flex-start}
+
+/* So arbeite ich */
+.arbeit{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.spalte{border-radius:10px;padding:30px}
+.spalte.ki{background:var(--sand)}
+.spalte.ich{background:var(--weiss);border:1px solid var(--line)}
+.spalte h3{margin-bottom:12px}
+.spalte ul{list-style:none}
+.spalte li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid rgba(18,57,59,.08)}
+.spalte li:last-child{border-bottom:0}
+.spalte li::before{content:"";position:absolute;left:2px;top:17px;width:10px;height:10px;border-radius:2px;background:var(--grau)}
+.spalte.ich li::before{background:var(--akzent)}
+.beispiel{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--akzent-flaeche);border-radius:10px;padding:26px 30px}
+.beispiel .vorher-nachher{font-family:var(--serif);font-size:26px;white-space:nowrap}
+.beispiel .vorher-nachher s{color:var(--grau);text-decoration-thickness:2px}
+
+/* Über mich */
+.ueber .c{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.zeitleiste{list-style:none;margin-top:28px;border-left:2px solid var(--line);padding-left:24px}
+.zeitleiste li{position:relative;padding-bottom:22px}
+.zeitleiste li::before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--akzent)}
+.zeitleiste li:last-child::before{background:var(--akzent)}
+.zeitleiste b{display:block;font-size:14px;color:var(--akzent-text);letter-spacing:.03em}
+
+/* Ablauf */
+.schritte{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px;counter-reset:s}
+.schritte li{border-top:3px solid var(--petrol);padding-top:20px}
+.schritte li::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--akzent-flaeche);font-weight:700;margin-bottom:14px}
+.schritte h3{font-size:20px;margin-bottom:8px}
+.schritte p{font-size:15px;color:var(--grau)}
+.dein-teil{display:block;margin-top:12px;font-size:14px;color:var(--petrol)!important}
+.dein-teil strong{color:var(--akzent-text)}
+
+/* Passt / passt nicht */
+.passt{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.passt > div{border-radius:10px;padding:30px;background:var(--weiss);border:1px solid var(--line)}
+.passt ul{list-style:none;margin-top:12px}
+.passt li{padding:8px 0 8px 30px;position:relative}
+.passt .ja li::before{content:"✓";position:absolute;left:0;font-weight:700;color:var(--akzent-text)}
+.passt .nein li::before{content:"–";position:absolute;left:2px;font-weight:700;color:var(--grau)}
+.passt .nein{background:transparent}
+
+/* Rechner */
+.rechner{background:var(--petrol);color:var(--bg)}
+.rechner .c{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.rechner .lead{color:#C9D3D1}
+.rechner form{background:var(--petrol-2);border-radius:10px;padding:30px;display:grid;gap:18px}
+.rechner label{font-size:14px;display:grid;gap:6px}
+.rechner input{font:inherit;font-size:18px;padding:12px 14px;border-radius:6px;border:1px solid #2c5557;background:#0a2325;color:var(--bg);width:100%}
+.ergebnis{border-top:1px solid #2c5557;padding-top:18px}
+.ergebnis b{font-family:var(--serif);font-weight:500;font-size:40px;color:var(--akzent-hell);display:block;line-height:1.1}
+.ergebnis p{font-size:15px;color:#C9D3D1;margin-top:6px}
+.rechner small{font-size:12px;color:#9FB1AF}
+
+/* Platzhalter */
+.platzhalter{border:2px dashed #C7C0B0;border-radius:10px;padding:28px;color:var(--grau);margin-top:36px;background:rgba(255,255,255,.5)}
+
+/* FAQ */
+.faq{max-width:820px;margin-top:36px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-family:var(--serif);font-size:21px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:18px;font-size:26px;color:var(--akzent-text);font-family:var(--sans)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 22px;color:var(--grau);max-width:68ch}
+
+/* Kontakt */
+.kontakt{background:var(--sand)}
+.kontakt .c{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.termin-box{background:var(--weiss);border-radius:10px;padding:30px;border:1px solid var(--line)}
+.termin-box p{font-size:14px;color:var(--grau);margin-top:14px}
+#termin-ziel{margin-top:16px}
+
+/* Fuß */
+.fuss-zeile{background:var(--petrol);color:#C9D3D1;padding:36px 0;font-size:14px}
+.fuss-zeile .c{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fuss-zeile a{color:var(--bg)}
+
+/* Mobil */
+@media(max-width:900px){
+  section{padding:68px 0}
+  .hero .c,.zwei,.ueber .c,.rechner .c,.kontakt .c{grid-template-columns:1fr;gap:40px}
+  .hero{padding-top:40px}
+  .foto{max-width:340px}
+  .zahlen .gitter{grid-template-columns:1fr 1fr}
+  .leistungen,.arbeit,.passt{grid-template-columns:1fr}
+  .schritte{grid-template-columns:1fr 1fr}
+  .beispiel{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  body{font-size:16px}
+  .schritte{grid-template-columns:1fr}
+  .zahlen .gitter{grid-template-columns:1fr}
+}
+
+/* Hero-Grafik: Ebenen */
+.hebel{background:var(--petrol);color:var(--bg);border-radius:12px;padding:30px 28px 26px;margin:0}
+.hebel figcaption{font-size:14px;color:#C9D3D1;margin-bottom:18px}
+.hebel ol{list-style:none;display:grid;gap:8px;justify-items:center}
+.hebel li{width:100%;background:#1C4A4C;border-radius:8px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.hebel li:nth-child(1){width:70%}.hebel li:nth-child(2){width:80%}.hebel li:nth-child(3){width:90%}
+.hebel li b{font-family:var(--serif);font-weight:500;font-size:19px}
+.hebel li span{font-size:13px;color:#C9D3D1}
+.hebel li.h-werbung{background:var(--akzent-hell);color:var(--petrol)}
+.hebel li.h-werbung span{color:var(--petrol);opacity:.8}
+.hebel-fuss{font-size:13px;color:#C9D3D1;margin-top:18px}
+
+/* Prinzipien */
+.prinzipien{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.prinzipien > div{background:var(--weiss);border:1px solid var(--line);border-radius:10px;padding:28px}
+.prinzipien h3{margin-bottom:10px}
+.prinzipien p{color:var(--grau)}
+
+/* Zusammenpassen */
+.passt-liste{list-style:none;border-top:1px solid var(--line)}
+.passt-liste li{padding:18px 0 18px 34px;border-bottom:1px solid var(--line);position:relative}
+.passt-liste li::before{content:"✓";position:absolute;left:4px;font-weight:700;color:var(--akzent-text)}
+
+@media(max-width:900px){.prinzipien{grid-template-columns:1fr}.hebel li{width:100%!important}}
