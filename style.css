@@ -177,18 +177,6 @@ section + section{border-top:1px solid var(--line)}
   .zahlen .gitter{grid-template-columns:1fr}
 }
 
-/* Hero-Grafik: Ebenen */
-.hebel{background:var(--petrol);color:var(--bg);border-radius:12px;padding:30px 28px 26px;margin:0}
-.hebel figcaption{font-size:14px;color:#C9D3D1;margin-bottom:18px}
-.hebel ol{list-style:none;display:grid;gap:8px;justify-items:center}
-.hebel li{width:100%;background:#1C4A4C;border-radius:8px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
-.hebel li:nth-child(1){width:70%}.hebel li:nth-child(2){width:80%}.hebel li:nth-child(3){width:90%}
-.hebel li b{font-family:var(--serif);font-weight:500;font-size:19px}
-.hebel li span{font-size:13px;color:#C9D3D1}
-.hebel li.h-werbung{background:var(--akzent-hell);color:var(--petrol)}
-.hebel li.h-werbung span{color:var(--petrol);opacity:.8}
-.hebel-fuss{font-size:13px;color:#C9D3D1;margin-top:18px}
-
 /* Prinzipien */
 .prinzipien{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
 .prinzipien > div{background:var(--weiss);border:1px solid var(--line);border-radius:10px;padding:28px}
@@ -200,4 +188,61 @@ section + section{border-top:1px solid var(--line)}
 .passt-liste li{padding:18px 0 18px 34px;border-bottom:1px solid var(--line);position:relative}
 .passt-liste li::before{content:"✓";position:absolute;left:4px;font-weight:700;color:var(--akzent-text)}
 
-@media(max-width:900px){.prinzipien{grid-template-columns:1fr}.hebel li{width:100%!important}}
+@media(max-width:900px){.prinzipien{grid-template-columns:1fr}}
+
+/* v3 (22.12.2026): Angebot auf einen Blick, Leistungen im Detail, Kennzahlen bei Über mich */
+html{scroll-padding-top:84px}
+.angebot{background:var(--petrol);color:var(--bg);border-radius:12px;padding:28px 24px 16px}
+.angebot h2{font-size:22px;margin:0 0 12px}
+.angebot a{display:grid;grid-template-columns:36px 1fr;gap:16px;align-items:center;padding:16px 4px;border-top:1px solid #2c5557;color:#C9D3D1;text-decoration:none;font-size:15px;line-height:1.45}
+.angebot b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;color:var(--bg)}
+.angebot a:hover b{color:var(--akzent)}
+.angebot svg{width:32px;height:32px;fill:none;stroke:var(--akzent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.frage li::before{content:"?"}
+.frage{margin-top:12px}
+.detail{margin-top:44px}
+.detail article{display:grid;grid-template-columns:1fr 1.7fr;gap:12px 56px;padding:34px 0;border-top:1px solid var(--line)}
+.detail h3{font-size:26px}
+.detail .wo{color:var(--akzent-text);font-size:15px;margin-top:6px}
+.detail ul{padding-left:20px;margin-top:12px;color:var(--grau)}
+.detail li{margin:6px 0}
+.mini{margin-top:20px;background:var(--weiss);border:1px solid var(--line);border-radius:10px;padding:0 22px}
+.mini summary{cursor:pointer;font-weight:600;padding:16px 0}
+.mini>p{color:var(--grau);font-size:16px}
+.mini form{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:18px 0 22px}
+.mini label{font-size:14px;display:grid;gap:6px}
+.mini input{font:inherit;font-size:17px;padding:11px 12px;border-radius:6px;border:1px solid #B9B3A5;background:var(--bg);color:var(--petrol);width:100%}
+.mini .ergebnis,.mini small{grid-column:1/-1}
+.mini .ergebnis{border-color:var(--line);padding-top:14px}
+.mini .ergebnis b{color:var(--petrol);font-size:34px}
+.mini .ergebnis p,.mini small{color:var(--grau)}
+.mini small{font-size:13px}
+.ueber .kennzahlen{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.kennzahlen div{border-top:3px solid var(--akzent);padding-top:16px}
+.kennzahlen b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,36px);line-height:1.15}
+.kennzahlen span{color:var(--grau);font-size:15px}
+.kennzahlen p{grid-column:1/-1;font-size:14px;color:var(--grau)}
+@media(max-width:900px){
+  .detail article{grid-template-columns:1fr}
+  .ueber .kennzahlen{gap:20px;margin-top:40px}
+}
+@media(max-width:560px){.ueber .kennzahlen,.mini form{grid-template-columns:1fr}}
+
+/* v4 (22.12.2026): Grafik "Was stimmen sollte, bevor Werbung laeuft", Fragenblock, Einstieg */
+.weg{background:var(--weiss);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.weg figcaption{font-family:var(--serif);font-size:22px;line-height:1.3;padding:28px 28px 14px}
+.weg ul{list-style:none;padding:0 28px 12px}
+.weg li{padding:15px 0 15px 38px;border-top:1px solid var(--line);position:relative}
+.weg li::before{content:"";position:absolute;left:3px;top:21px;width:14px;height:8px;border:solid var(--akzent-text);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.weg b{display:block;font-weight:600}
+.weg span{display:block;color:var(--grau);font-size:15px;line-height:1.5}
+.weg p{background:var(--akzent);padding:18px 28px 20px 66px}
+.weg p b{font-family:var(--serif);font-weight:500;font-size:20px}
+.weg p span{color:var(--petrol)}
+.bekannt{margin-top:64px}
+.bekannt .frage{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;margin-top:18px}
+.start{list-style:none;border-top:1px solid var(--line)}
+.start li{padding:20px 0;border-bottom:1px solid var(--line)}
+.start b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;line-height:1.35}
+.start span{color:var(--grau)}
+@media(max-width:900px){.bekannt{margin-top:44px}.bekannt .frage{grid-template-columns:1fr}}
