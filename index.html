@@ -7,11 +7,13 @@
 <meta name="description" content="Marktplatz-Beratung aus Hamburg: Betreuung, Werbung, KI-Automatisierung und Schulung für Marken auf Amazon, Otto, Kaufland und Co. Kostenloses Erstgespräch.">
 <link rel="canonical" href="https://davidrehan.de/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="David Rehan">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Marktplatz-Beratung &amp; Automatisierung aus Hamburg | David Rehan">
 <meta property="og:description" content="Betreuung, Werbung und Automatisierung für Marken auf Amazon, Otto, Kaufland und Shop Apotheke. Mit einer Strategie, die beim Produkt ansetzt.">
 <meta property="og:url" content="https://davidrehan.de/">
 <meta property="og:image" content="https://davidrehan.de/img/og.jpg">
+<meta property="og:image:alt" content="David Rehan, Marktplatz-Beratung aus Hamburg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/fraunces-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -22,8 +24,9 @@
 {
   "@context":"https://schema.org",
   "@graph":[
-    {"@type":"Person","@id":"https://davidrehan.de/#person","name":"David Rehan","jobTitle":"E-Commerce- und Marktplatz-Berater","url":"https://davidrehan.de/","sameAs":["https://www.linkedin.com/in/david-rehan-b8ba50321/"],"address":{"@type":"PostalAddress","addressLocality":"Hamburg","addressCountry":"DE"},"knowsAbout":["Marktplatz-Management","Amazon Seller Central","Amazon Advertising","Otto Market","Kaufland Marketplace","KI-Automatisierung im E-Commerce"]},
-    {"@type":"ProfessionalService","@id":"https://davidrehan.de/#service","name":"David Rehan – Marktplatz-Beratung & Automatisierung","url":"https://davidrehan.de/","founder":{"@id":"https://davidrehan.de/#person"},"areaServed":["DE","AT","CH"],"address":{"@type":"PostalAddress","addressLocality":"Hamburg","addressCountry":"DE"},"email":"kontakt@davidrehan.de","serviceType":["Marktplatz-Beratung","Marktplatz-Betreuung","Marktplatz-Werbung","Prozessautomatisierung mit KI","Schulungen zu Marktplatz-Werbung und KI"]}
+    {"@type":"WebSite","@id":"https://davidrehan.de/#website","name":"David Rehan","alternateName":"davidrehan.de","url":"https://davidrehan.de/","inLanguage":"de-DE","publisher":{"@id":"https://davidrehan.de/#person"}},
+    {"@type":"Person","@id":"https://davidrehan.de/#person","name":"David Rehan","jobTitle":"E-Commerce- und Marktplatz-Berater","image":"https://davidrehan.de/img/david-rehan.jpg","url":"https://davidrehan.de/","sameAs":["https://www.linkedin.com/in/david-rehan-b8ba50321/"],"address":{"@type":"PostalAddress","addressLocality":"Hamburg","addressCountry":"DE"},"knowsAbout":["Marktplatz-Management","Amazon Seller Central","Amazon Advertising","Otto Market","Kaufland Marketplace","Shop Apotheke","KI-Automatisierung im E-Commerce"]},
+    {"@type":"ProfessionalService","@id":"https://davidrehan.de/#service","name":"David Rehan – Marktplatz-Beratung & Automatisierung","image":"https://davidrehan.de/img/og.jpg","sameAs":["https://www.linkedin.com/company/davidrehan/"],"url":"https://davidrehan.de/","founder":{"@id":"https://davidrehan.de/#person"},"areaServed":["DE","AT","CH"],"address":{"@type":"PostalAddress","addressLocality":"Hamburg","addressCountry":"DE"},"email":"kontakt@davidrehan.de","serviceType":["Marktplatz-Beratung","Marktplatz-Betreuung","Marktplatz-Werbung","Automatisierung mit KI","Schulungen zu Marktplatz-Werbung und KI"]}
   ]
 }
 </script>
@@ -34,12 +37,15 @@
   <div class="c">
     <a class="marke" href="#">David Rehan</a>
     <nav class="nav" aria-label="Hauptnavigation">
-      <a href="#leistungen">Leistungen</a>
-      <a href="#arbeitsweise">Vorteile</a>
-      <a href="#ablauf">Ablauf</a>
-      <a href="#ueber-mich">Über mich</a>
-      <a href="#faq">FAQ</a>
+      <div class="links" id="menue">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#arbeitsweise">Mein Ansatz</a>
+        <a href="#ablauf">Ablauf</a>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#faq">FAQ</a>
+      </div>
       <a class="btn" href="#kontakt">Erstgespräch</a>
+      <button class="menue-knopf" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menue"><svg class="auf" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="zu" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </nav>
   </div>
 </header>
@@ -50,12 +56,14 @@
 <section class="hero">
   <div class="c">
     <div>
-      <p class="kicker">Amazon · Otto · Kaufland · Shop Apotheke · und weitere</p>
+      <div class="person"><img src="img/david-klein.webp" width="240" height="240" alt="David Rehan"><div><b>David Rehan</b><span>Marktplatz-Berater aus Hamburg</span></div></div>
+      <p class="kicker">Amazon · Otto · Kaufland · Shop Apotheke&nbsp;· und weitere</p>
       <h1>Mehr aus deinem Marktplatz-Geschäft herausholen.</h1>
       <p class="lead">Mit einer Strategie, die beim Produkt ansetzt. Betreuung, Werbung und Automatisierung aus einer Hand, mit einem festen Ansprechpartner.</p>
       <div class="aktion">
         <a class="btn" href="#kontakt">Kostenloses Erstgespräch</a>
         <a class="link" href="#leistungen">Leistungen im Detail</a>
+        <p class="klein">In 30 Minuten schauen wir, wo deine größten Potenziale liegen.</p>
       </div>
     </div>
     <div class="angebot">
@@ -153,6 +161,7 @@
         <ul><li>Werbung selbst schalten: Kampagnen auf Amazon, Otto, Kaufland und Co. aufbauen und steuern</li><li>KI im Arbeitsalltag: Tools wie Claude sinnvoll einsetzen und eigene Abläufe automatisieren</li><li>Strategisches Coaching, zum Beispiel für den Einstieg auf Marktplätzen</li></ul></div>
       </article>
     </div>
+    <div class="weiter"><p>Du weißt noch nicht genau, was du davon brauchst? Dann lass uns das gerne zusammen anschauen.</p><a class="btn" href="#kontakt">Erstgespräch buchen</a></div>
   </div>
 </section>
 
@@ -179,10 +188,10 @@
       <p class="grau" style="margin-top:16px">Wir fangen dort an, wo es dir am meisten bringt. Was das ist, klären wir im Erstgespräch.</p>
     </div>
     <ul class="start">
-      <li><b>Du willst auf Marktplätzen starten.</b><span>Wir finden heraus, welcher zu deinen Produkten passt, und planen den Einstieg.</span></li>
-      <li><b>Du verkaufst schon und willst mehr herausholen.</b><span>Ich verbessere Listings und Werbung und kümmere mich laufend um deinen Account.</span></li>
-      <li><b>Du willst auf weitere Marktplätze.</b><span>Ich baue Otto, Kaufland und andere mit einer eigenen Strategie auf.</span></li>
-      <li><b>Du willst Abläufe automatisieren.</b><span>Ich richte sie ein oder zeige deinem Team, wie es selbst geht. Das geht auch unabhängig von Marktplätzen.</span></li>
+      <li><b>Du willst auf Marktplätzen starten.</b><span>Wir finden heraus, welcher zu deinen Produkten passt, und planen den Einstieg.</span><br><a class="link" href="#schulung">Coaching für den Einstieg</a></li>
+      <li><b>Du verkaufst schon und willst mehr herausholen.</b><span>Ich verbessere Listings und Werbung und kümmere mich laufend um deinen Account.</span><br><a class="link" href="#betreuung">Zur Marktplatz-Betreuung</a></li>
+      <li><b>Du willst auf weitere Marktplätze.</b><span>Ich baue Otto, Kaufland und andere mit einer eigenen Strategie auf.</span><br><a class="link" href="#betreuung">Strategie je Marktplatz</a></li>
+      <li><b>Du willst Abläufe automatisieren.</b><span>Ich richte sie ein oder zeige deinem Team, wie es selbst geht. Das geht auch unabhängig von Marktplätzen.</span><br><a class="link" href="#automatisierung">Zur Automatisierung mit KI</a></li>
     </ul>
   </div>
 </section>
@@ -191,7 +200,7 @@
 <section id="ueber-mich" class="ueber">
   <div class="c">
     <div class="foto">
-      <picture><source srcset="img/david-rehan.webp" type="image/webp"><img src="img/david-rehan.jpg" alt="David Rehan" width="1000" height="1250" loading="lazy"></picture>
+      <picture><source srcset="img/david-rehan.webp" type="image/webp"><img src="img/david-rehan.jpg" alt="David Rehan, Marktplatz-Berater aus Hamburg" width="1000" height="1250" loading="lazy"></picture>
     </div>
     <div>
       <p class="kicker">Über mich</p>
@@ -212,6 +221,7 @@
     <div><b>8 Länder</b><span>in Europa und den USA*</span></div>
     <p>* in meiner Zeit als Advertising Manager in einer Agentur betreut.</p>
   </div>
+  <div class="c"><div class="weiter"><p>Du kannst dir vorstellen, mit mir zu arbeiten? Dann lass uns gerne sprechen.</p><a class="btn" href="#kontakt">Erstgespräch buchen</a></div></div>
 </section>
 
 <!-- 8 FAQ -->
@@ -244,7 +254,7 @@
     </div>
     <div class="termin-box">
       <button class="btn" type="button" id="termin-laden">Termin auswählen</button>
-      <p>Der Kalender von Calendly wird erst nach deinem Klick geladen. Dabei werden Daten an Calendly übertragen, mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+      <p>Mit dem Klick stimmst du zu, dass der Kalender von Calendly geladen wird. Dabei werden Daten wie deine IP-Adresse an Calendly in den USA übertragen, und Calendly kann Cookies setzen. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
       <div id="termin-ziel"></div>
     </div>
   </div>
@@ -255,11 +265,21 @@
 <footer class="fuss-zeile">
   <div class="c">
     <span>© 2026 David Rehan · Hamburg</span>
-    <span><a href="https://www.linkedin.com/in/david-rehan-b8ba50321/" target="_blank" rel="noopener me">LinkedIn</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+    <span><a href="https://www.linkedin.com/in/david-rehan-b8ba50321/" target="_blank" rel="noopener me">LinkedIn</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <button type="button" class="wie-link" data-cookies>Cookie-Einstellungen</button></span>
   </div>
 </footer>
 
 <script>
+// Handy-Menue
+(function(){
+  var k=document.querySelector('.kopf'),b=k.querySelector('.menue-knopf');
+  function stell(o){k.classList.toggle('offen',o);b.setAttribute('aria-expanded',o)}
+  b.addEventListener('click',function(){stell(!k.classList.contains('offen'))});
+  k.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){stell(false)})});
+  document.addEventListener('click',function(e){if(!k.contains(e.target))stell(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){stell(false)}});
+})();
+
 // Werbeanteil-Rechner
 (function(){
   var u=document.getElementById('umsatz'),k=document.getElementById('kosten'),w=document.getElementById('tacos-wert'),t=document.getElementById('tacos-text');
@@ -282,5 +302,15 @@ document.getElementById('termin-laden').addEventListener('click',function(){
 });
 
 </script>
+<div class="cookies" id="cookies" role="dialog" aria-label="Cookie-Einstellungen" hidden>
+  <p><b>Darf ich Cookies nutzen?</b> Ich würde gerne sehen, welche Inhalte dir weiterhelfen, und dir später passende Anzeigen zeigen. Dafür nutze ich Dienste von Google, Microsoft und Meta (Facebook, Instagram), die Cookies setzen und Daten auch in den USA verarbeiten. Deine Wahl kannst du unten auf der Seite jederzeit ändern. <a href="datenschutz.html">Datenschutz</a></p>
+  <div class="mehr">
+    <label><input type="checkbox" id="c-statistik"> <span><b>Statistik</b>Google Analytics, Microsoft Clarity</span></label>
+    <label><input type="checkbox" id="c-marketing"> <span><b>Marketing</b>Meta (Facebook, Instagram)</span></label>
+    <button type="button" data-wahl="teil">Auswahl speichern</button>
+  </div>
+  <div class="knoepfe"><button type="button" data-wahl="ja">Zustimmen</button><button type="button" data-wahl="nein">Ablehnen</button><button type="button" data-wahl="mehr">Auswählen</button></div>
+</div>
+<script src="tracking.js"></script>
 </body>
 </html>
