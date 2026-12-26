@@ -53,18 +53,21 @@ var STAND = '1'; // bei neuen Diensten erhoehen, dann wird neu gefragt
       fbq('track', 'PageView');
     }
   }
+  function raeumeAuf() {
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      ['', ';domain=' + location.hostname, ';domain=.' + location.hostname].forEach(function (d) {
+        document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d;
+      });
+    });
+  }
   function speichere(statistik, marketing) {
     var alt = wahl;
     wahl = { stand: STAND, statistik: statistik, marketing: marketing, zeit: new Date().toISOString() };
     try { localStorage.setItem('einwilligung', JSON.stringify(wahl)); } catch (e) {}
     box.hidden = true;
     if (alt && (alt.statistik || alt.marketing)) { // geaenderte Wahl: Dienste sauber beenden
-      document.cookie.split(';').forEach(function (c) {
-        var n = c.split('=')[0].trim();
-        ['', ';domain=' + location.hostname, ';domain=.' + location.hostname].forEach(function (d) {
-          document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d;
-        });
-      });
+      raeumeAuf();
       location.reload();
     } else starte(wahl);
   }
@@ -87,6 +90,7 @@ var STAND = '1'; // bei neuen Diensten erhoehen, dann wird neu gefragt
     });
   });
   if (wahl) starte(wahl); else box.hidden = false;
+  if (!wahl || !(wahl.statistik || wahl.marketing)) raeumeAuf(); // Google Analytics schreibt beim Verlassen der Seite manchmal noch einen Cookie
 
   // Was fuer das Geschaeft zaehlt
   function melde(name, daten) {
